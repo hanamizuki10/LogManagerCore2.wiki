@@ -3,14 +3,14 @@ Welcome to the LogManagerCore2 wiki!
 これは、忘備録としてGitHubにアップロードしています。
 ログファイルを出力するためのクラスライブラリ
 
-■利用パッケージ
+# ■利用パッケージ
 このプロジェクトは、NuGetを利用して、以下のパッケージをインストールさせています。
-　・Microsoft.AspNetCore（2.2.0）
+　* ・Microsoft.AspNetCore（2.2.0）
 　　　　configファイルを取り込むために利用
 　　　　このパッケージをインストールしなければ、
 　　　　using Microsoft.Extensions.Configurationが利用できない。
 
-　・System.Text.Encoding.CodePages（4.5.0）
+　* ・System.Text.Encoding.CodePages（4.5.0）
 　　　　日本語文字列のエンコーディングに利用
 　　　　このパッケージをインストールしなければ、以下のロジックが実行時にエラーとなる。
 　　　　　Encoding.GetEncoding("shift_jis");
