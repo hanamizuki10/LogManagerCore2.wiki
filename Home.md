@@ -22,3 +22,5 @@ LogManagerCore2 は、ログファイルを出力するためのクラスライ�
 　　　　　Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);  <br/>
 
 ***
+※LogManagerCore2UnitTestは、今は、まだ内容が適当である。
+
