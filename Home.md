@@ -16,8 +16,7 @@ LogManagerCore2 は、ログファイルを出力するためのクラスライ�
 　　　　　Encoding.GetEncoding("shift_jis");<br/>
 　　　　※発生する例外※<br/>
 `ArgumentException: 'shift_jis' is not a supported encoding name.For information on defining a custom encoding, see the documentation for the Encoding.RegisterProvider method.`<br/>
-　　　　　 
-         
+
 　　　　この例外を発生させないためには、当パッケージを追加インストールして、<br/>
 　　　　以下の命令文をEncoding.GetEncoding("shift_jis")の前に呼び出す。<br/>
 　　　　　Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);  <br/>
